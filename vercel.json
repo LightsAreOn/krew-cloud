@@ -1,4 +1,5 @@
 {
+  "regions": ["dub1"],
   "rewrites": [
     { "source": "/career", "destination": "https://krew-hunt.vercel.app/" },
     { "source": "/career/:path*", "destination": "https://krew-hunt.vercel.app/:path*" },
